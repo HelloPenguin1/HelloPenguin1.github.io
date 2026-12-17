@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#1c1c1e"/>
+  <g transform="translate(32 32)" fill="#f2efe8">
+    <!-- Six long spikes, as in Webb's diffraction pattern -->
+    <path id="spike" d="M0 -24 L2.2 0 L0 24 L-2.2 0 Z"/>
+    <use href="#spike" transform="rotate(60)"/>
+    <use href="#spike" transform="rotate(120)"/>
+    <!-- Two short horizontal spikes from the secondary mirror strut -->
+    <path d="M-13 0 L0 -1.3 L13 0 L0 1.3 Z"/>
+    <circle r="4.2"/>
+  </g>
+</svg>
