@@ -1,0 +1,61 @@
+\documentclass[11pt, a4paper]{article}
+\usepackage{cvstyle}
+\hypersetup{pdftitle = {Soham Datta: CV}, pdfauthor = {Soham Datta}}
+
+\begin{document}
+
+\cvheader{Soham Datta}{%
+  \href{mailto:dattasoham05@gmail.com}{dattasoham05@gmail.com}\sep
+  \href{https://hellopenguin1.github.io}{hellopenguin1.github.io}\sep
+  \href{https://github.com/HelloPenguin1}{github.com/HelloPenguin1}\sep
+  \href{https://www.linkedin.com/in/soham-datta-293722283/}{LinkedIn}}
+
+\cvsection{Education}
+
+\entry{Bennett University}{BTech in Computer Science and Engineering, AI and ML specialisation\textup{, CGPA 8.72/10}}{Expected 2027}{Greater Noida}
+
+\cvsection{Research}
+
+\entry{Agentic Graph-RAG for Type 2 Diabetes Nursing}{Undergraduate research}{2025–2026}{\href{https://github.com/HelloPenguin1/Agentic_HybridRAG_for_T2D}{GitHub}}
+\begin{points}
+  \item Built a LangGraph workflow that routes each nursing question to a Neo4j drug graph built from DrugBank, a Qdrant index of clinical guidelines, or both, then checks the answer against the evidence and cites it.
+  \item Compared five retrieval setups on Hit@5, NDCG@5 and latency. Reciprocal rank fusion with 0.7/0.3 weights reached a Hit@5 of 0.90.
+  \item Evaluated six workflow variants over 240 traced runs in LangSmith with fact-level LLM-as-judge scoring: 94.6\% routing accuracy, up to 97\% correctness and 84.5\% completeness.
+\end{points}
+
+\entry{Spinal Metastatic Lesion Classification in CT}{Undergraduate research}{In progress}{}
+\begin{points}
+  \item Classifies every vertebra in whole-spine CT as normal, lytic, blastic or mixed, comparing 2D and 3D CNNs.
+\end{points}
+
+\cvsection{Projects}
+
+\project{SEC Filings Analyst}{\href{https://github.com/HelloPenguin1/Agentic_Finance_System}{GitHub}}{2026}
+\begin{points}
+  \item Five LangGraph agents split a question about a company across its 10-K and 10-Q filings from SEC EDGAR and return findings with citations.
+  \item Built the retrieval pipeline: chunking, BAAI bge-small-en-v1.5 embeddings, ChromaDB with metadata filters and cross-encoder reranking, served from FastAPI in Docker on Google Cloud Run.
+\end{points}
+
+\project{Multi-paper Q\&A}{\href{https://github.com/HelloPenguin1/Academic-PDF-Retrieval-Augmented-Generation-Assistant}{GitHub}}{2025}
+\begin{points}
+  \item Combined BM25 and FAISS search with Docling text and table extraction, cross-encoder reranking and conversational memory.
+  \item Measured single- and multi-paper questions with RAGAS and LangSmith. Tuning raised context recall by 53\% and faithfulness by 39\%, ending at 95\% context precision and 77\% context recall.
+\end{points}
+
+\project{GPT from Scratch}{\href{https://github.com/HelloPenguin1/neetcode-gpt}{GitHub}}{2026}
+\begin{points}
+  \item Wrote attention, grouped-query attention, a KV cache, RMS normalisation and a BPE tokenizer by hand in PyTorch through the NeetCode ML course, then assembled them into a GPT and trained it.
+\end{points}
+
+\project{ObligationWatch}{\href{https://github.com/HelloPenguin1/ObligationWatch}{GitHub}}{2026–present}
+\begin{points}
+  \item An agent that watches contract deadlines stored in Postgres and drafts notices, books calendar time or escalates through MCP tools.
+\end{points}
+
+\cvsection{Skills}
+
+\skill{Languages and ML}{Python, SQL, PyTorch, scikit-learn, XGBoost, LightGBM, SHAP}
+\skill{LLMs and retrieval}{LangGraph, LangChain, LangSmith, RAGAS, Neo4j, Qdrant, ChromaDB, FAISS}
+\skill{Deployment}{FastAPI, Docker, Google Cloud Run, Streamlit, Postgres, Git}
+
+\end{document}

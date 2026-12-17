@@ -1,0 +1,2 @@
+# GitHub Pages settings. The CV source stays in the repo but is not published.
+exclude: [cv]

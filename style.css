@@ -1,0 +1,213 @@
+/* Theme. The inline script in index.html sets data-theme before first paint. */
+
+:root {
+  color-scheme: light;
+  --paper: #f7f6f3;
+  --ink: #111111;
+  --text: #374151;
+  --muted: #6b6a66;
+  --faint: #9ca3af;
+  --line: #e2e0da;
+  --well: #eceae5;
+  --select: #d6e4f5;
+
+  --space: 16px;
+  --block: 40px;
+  --leading: 1.7;
+  --sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #1c1c1e;
+  --ink: #f2f2f2;
+  --text: #c4c4c6;
+  --muted: #9a9a9e;
+  --faint: #8e8e93;
+  --line: #333336;
+  --well: #242426;
+  --select: #34465f;
+}
+
+/* Base */
+
+*, ::before, ::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  color: var(--text);
+  background: var(--paper);
+  font: 15px/1.5 var(--sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection { background: var(--select); color: var(--ink); }
+
+:focus-visible { outline: 2px solid var(--faint); outline-offset: 2px; }
+
+main {
+  max-width: 672px;
+  margin: 0 auto;
+  padding: var(--block) 32px 96px;
+  overflow-wrap: break-word;
+}
+
+p {
+  margin: 0 0 var(--space);
+  line-height: var(--leading);
+  text-wrap: pretty;
+}
+
+a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--ink) 25%, transparent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: text-decoration-color .15s ease-out;
+}
+
+a:hover { text-decoration-color: var(--ink); }
+
+/* Header */
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin-bottom: var(--block);
+}
+
+h1 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: -.01em;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 14px;
+}
+
+nav a {
+  color: var(--text);
+  text-decoration: none;
+  transition: color .15s ease-out;
+}
+
+nav a:hover { color: var(--ink); }
+
+.theme {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  margin: -6px -8px -6px -4px;
+  padding: 0;
+  border: 0;
+  color: var(--text);
+  background: transparent;
+  cursor: pointer;
+}
+
+.theme:hover { color: var(--ink); }
+
+.theme span {
+  width: 13px;
+  height: 13px;
+  border: 1.25px solid currentColor;
+  border-radius: 50%;
+  background: linear-gradient(to right, currentColor 50%, transparent 50%);
+}
+
+/* Cover photo */
+
+figure { margin: 0 0 37px; }
+
+figure img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 12 / 5;
+  object-fit: cover;
+  border-radius: 4px;
+  background: var(--well);
+}
+
+/* Intro list */
+
+.work {
+  margin: 0 0 var(--space);
+  padding-left: 20px;
+  line-height: var(--leading);
+}
+
+.work li { padding-left: 2px; text-wrap: pretty; }
+.work li + li { margin-top: 8px; }
+.work li::marker { color: var(--faint); }
+
+/* Projects
+
+   The margins here are tuned so the visible gaps, measured from the text
+   rather than its line box, are 40px above the divider and 32px below it.
+   The gap under the heading matches the gap between projects. */
+
+section {
+  margin-top: 36px;
+  padding-top: 31px;
+  border-top: 1px solid var(--line);
+}
+
+h2 {
+  margin: 0 0 22px;
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.projects {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.projects li + li { margin-top: 20px; }
+
+.project-name {
+  color: var(--ink);
+  font-weight: 500;
+  line-height: var(--leading);
+  text-decoration-color: transparent;
+}
+
+.project-name:hover { text-decoration-color: var(--ink); }
+
+.project-summary {
+  margin: 2px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+
+/* Small screens */
+
+@media (max-width: 520px) {
+  main { padding: 28px 20px 72px; }
+  header { margin-bottom: 28px; }
+  nav { gap: 14px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}

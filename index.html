@@ -1,198 +1,107 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#1a1918" />
-  <meta name="description" content="Soham Datta — AI engineering, research, and selected projects." />
-  <title>Soham Datta Portfolio</title>
-  <link rel="icon" type="image/jpeg" href="profile_pic.jpg">
-  <style>
-    :root {
-      --paper: #1a1918;
-      --ink: #e8e4dc;
-      --muted: #918c84;
-      --line: #393633;
-      --soft: #242220;
-      --accent: #c5b9a7;
-      --max: 850px;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      background: var(--paper);
-      color: var(--ink);
-      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: 15px;
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
-    }
-    a { color: inherit; text-decoration: none; }
-    a:hover { color: var(--muted); }
-    .page { width: min(var(--max), calc(100% - 48px)); margin: 0 auto; }
-    header { padding-top: 30px; }
-    .topline {
-      display: flex; justify-content: space-between; align-items: center;
-      gap: 20px; padding: 0 0 16px; color: var(--muted);
-      font-size: 12px; letter-spacing: .04em;
-    }
-    .topline nav { display: flex; gap: 20px; flex-wrap: wrap; }
-    .topline a { transition: color .2s ease; }
-    .cover {
-      width: 100%; aspect-ratio: 1.727 / 1; display: block;
-      object-fit: cover; object-position: center;
-      border-radius: 2px; background: #101a32;
-    }
-    main { padding: 46px 0 74px; }
-    .intro { max-width: 660px; margin-bottom: 52px; }
-    h1 {
-      margin: 0 0 12px; font-size: clamp(28px, 5vw, 38px);
-      letter-spacing: -.055em; line-height: 1.12; font-weight: 500;
-    }
-    .intro p { margin: 0; color: #c0bbb2; font-size: 16px; line-height: 1.75; }
-    .intro .subline { margin-top: 12px; color: var(--muted); font-size: 13px; }
-    section { margin-top: 48px; }
-    .section-head {
-      display: grid; grid-template-columns: 1fr auto; align-items: baseline;
-      gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 10px;
-      margin-bottom: 0;
-    }
-    h2 { margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .11em; text-transform: uppercase; }
-    .section-note { color: var(--muted); font-size: 12px; }
-    .item {
-      display: grid; grid-template-columns: minmax(0, 1fr) auto;
-      gap: 18px; padding: 17px 0 18px; border-bottom: 1px solid var(--line);
-    }
-    .item-title {
-      display: inline-block; margin: 0; font-size: 16px; font-weight: 500;
-      letter-spacing: -.015em; line-height: 1.45;
-    }
-    .item p { max-width: 650px; margin: 5px 0 0; color: #aaa49b; font-size: 13px; line-height: 1.65; }
-    .item-meta { display: flex; align-items: flex-start; gap: 14px; color: var(--muted); font-size: 12px; white-space: nowrap; padding-top: 3px; }
-    .item-meta a { border-bottom: 1px solid #625d56; padding-bottom: 1px; }
-    .pending { color: #77716a; font-style: italic; }
-    .small-link { margin-top: 24px; display: inline-block; font-size: 13px; border-bottom: 1px solid var(--line); padding-bottom: 2px; }
-    footer {
-      border-top: 1px solid var(--line); padding: 19px 0 30px;
-      display: flex; justify-content: space-between; gap: 15px; flex-wrap: wrap;
-      color: var(--muted); font-size: 12px;
-    }
-    .contact-links { display: flex; gap: 18px; flex-wrap: wrap; }
-    @media (max-width: 600px) {
-      .page { width: min(100% - 32px, var(--max)); }
-      header { padding-top: 18px; }
-      .topline { align-items: flex-start; flex-direction: column; gap: 8px; }
-      .topline nav { gap: 15px; }
-      main { padding-top: 34px; }
-      .intro { margin-bottom: 42px; }
-      .item { grid-template-columns: 1fr; gap: 7px; padding: 15px 0; }
-      .item-meta { padding-top: 0; }
-      section { margin-top: 40px; }
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Soham Datta</title>
+  <meta name="description" content="Soham Datta is a final year CS student working on applied LLMs.">
+  <meta name="author" content="Soham Datta">
+  <link rel="canonical" href="https://hellopenguin1.github.io/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Soham Datta">
+  <meta property="og:title" content="Soham Datta">
+  <meta property="og:description" content="Final year CS student working on applied LLMs.">
+  <meta property="og:url" content="https://hellopenguin1.github.io/">
+  <meta property="og:image" content="https://hellopenguin1.github.io/portfolio-cover.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="926">
+  <meta property="og:image:alt" content="Cosmic Cliffs in the Carina Nebula, imaged by the James Webb Space Telescope">
+  <meta property="og:locale" content="en_US">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Soham Datta">
+  <meta name="twitter:description" content="Final year CS student working on applied LLMs.">
+  <meta name="twitter:image" content="https://hellopenguin1.github.io/portfolio-cover.jpg">
+  <meta name="twitter:image:alt" content="Cosmic Cliffs in the Carina Nebula, imaged by the James Webb Space Telescope">
+
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f7f6f3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1c1c1e" media="(prefers-color-scheme: dark)">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <script>
+    // Set the theme before first paint: the saved choice, otherwise the system's.
+    (() => {
+      let theme = null;
+      try { theme = localStorage.getItem('theme'); } catch {}
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <div class="page">
+  <main>
     <header>
-      <div class="topline">
-        <a href="#top" aria-label="Soham Datta home">Soham Datta</a>
-        <nav aria-label="Page navigation">
-          <a href="#working">Currently working on</a>
-          <a href="#research">Research</a>
-          <a href="#projects">Projects</a>
-          <a href="#contact">Contact</a>
-        </nav>
-      </div>
-      <img class="cover" src="portfolio-cover.jpg" alt="A wide view of a star field and glowing nebula" />
+      <h1>Soham Datta</h1>
+      <nav aria-label="Main navigation">
+        <a href="mailto:dattasoham05@gmail.com">Email</a>
+        <a href="CV.pdf">CV</a>
+        <a href="https://github.com/HelloPenguin1">GitHub</a>
+        <a href="https://www.linkedin.com/in/soham-datta-293722283/">LinkedIn</a>
+        <button class="theme" type="button" aria-label="Switch to dark mode">
+          <span aria-hidden="true"></span>
+        </button>
+      </nav>
     </header>
 
-    <main id="top">
-      <div class="intro">
-        <h1>Building AI systems, from mathematical foundations to production.</h1>
-        <p>
-          Heya I'm Soham, a CS engineering undergrad specializing in AI engineering. 
-          
-        </p>
-        <p class="subline">B.Tech, Computer Science Engineering (AI/ML) · Bennett University · India </p>
-      </div>
+    <figure>
+      <img src="portfolio-cover.jpg" alt="A ridge of dust and gas below a field of stars in the Carina Nebula">
+    </figure>
 
-      <section id="working" aria-labelledby="working-title">
-        <div class="section-head">
-          <h2 id="working-title">Currently working on</h2>
-          <span class="section-note">In progress</span>
-        </div>
-        <article class="item">
-          <div>
-            <h3 class="item-title">Implementing AI components from scratch</h3>
-            <p>Implementing LLM building blocks and the mathematical ideas behind them from scratch, translating core concepts into working code rather than treating model components as black boxes.</p>
-          </div>
-          <div class="item-meta"><span>Ongoing</span><a href="https://github.com/HelloPenguin1/From_Scratch_Series" target="_blank" rel="noopener noreferrer">GitHub</a></div>
-        </article>
-        <article class="item">
-          <div>
-            <h3 class="item-title">Autonomous Contract Compliance Agent</h3>
-            <p>An autonomous legal-ops agent that monitors a PostgreSQL store of extracted contract deadlines on a recurring schedule, deciding when to draft notifications, hold calendar slots, or escalate edge cases. Building with a plan-act-observe loop and bidirectional Model Context Protocol (MCP) tools, with deployment planned on Azure.</p>
-          </div>
-          <div class="item-meta"><span>In progress</span><a href="https://github.com/HelloPenguin1/ObligationWatch" target="_blank" rel="noopener noreferrer">GitHub</a></div>
-        </article>
-      </section>
+    <p>Hey, I'm a final year cs/eng student working on applied LLMs. At the moment, my focus is understanding the underlying math behind transformers.</p>
 
-      <section id="research" aria-labelledby="research-title">
-        <div class="section-head">
-          <h2 id="research-title">Research</h2>
-          <span class="section-note">Selected work</span>
-        </div>
-        <article class="item">
-          <div>
-            <h3 class="item-title">Agentic Hybrid Graph-RAG for Diabetes Nursing Support</h3>
-            <p>A multi-agent nursing support research system that combines a Neo4j knowledge graph of drug properties and contraindication relationships with Qdrant-indexed clinical guidelines with routing and hallucination checking mechanisms to provide cited responses.</p>
-          </div>
-          <div class="item-meta"><span>Under Peer Review</span><a href="https://github.com/HelloPenguin1/Agentic_HybridRAG_for_T2D" target="_blank" rel="noopener noreferrer">GitHub</a></div>
-        </article>
-        <article class="item">
-          <div>
-            <h3 class="item-title">Vertebra-Level CT Classification of Spinal Metastatic Lesions</h3>
-            <p>A medical classification study that extracts standardized vertebral volumes from whole-spine CT scans to classify normal cases and osteolytic, osteoblastic, and mixed lesions. Evaluates a range of 2D and 3D convolutional models—including DenseNet121-3D, ResNet18-3D, SE-ResNet18-3D, MedicalNet ResNet18, and Inflated 3D (I3D).</p>
-          </div>
-          <div class="item-meta"><span>Re-edits in Progress</span><a href="https://github.com/HelloPenguin1/Spinal-metastatic-lesion-classification" target="_blank" rel="noopener noreferrer">GitHub</a></div>
-        </article>
-      </section>
+    <p>I work and research across the domain, some notable mentions:</p>
+    <ul class="work">
+      <li>An <a href="https://github.com/HelloPenguin1/Agentic_HybridRAG_for_T2D">Adaptive RAG</a> for type 2 diabetes nursing questions, using a DrugBank graph and ADA guidelines.</li>
+      <li>Classifying spinal metastases on CT scans by comparing 2D and 3D CNNs on individual vertebrae.</li>
+      <li>A legal ops agent that tracks contract notice periods and sends a reminder when notice is due.</li>
+      <li>A <a href="https://github.com/HelloPenguin1/From_Scratch_Series">from scratch repo</a> for the smaller pieces I use elsewhere. It has my implementations of scaled dot product attention, BPE, and BM25, plus a token bucket rate limiter.</li>
+    </ul>
+    <p>Before getting into LLMs, I worked on <a href="https://github.com/HelloPenguin1/DeBlur_Using_UNET">image deblurring with a U-Net</a> and <a href="https://github.com/HelloPenguin1/Action_Recognition_Using_ConvLSTM2D">action recognition on video</a> with a ConvLSTM.</p>
+    <p>I'm interested in applied research and engineering around LLMs. It's fascinating to see <a href="https://openai.com/index/navier-stokes-solution/">what frontier models can do</a>. If you're hiring, <a href="mailto:dattasoham05@gmail.com">do reach out</a>.</p>
 
-      <section id="projects" aria-labelledby="projects-title">
-        <div class="section-head">
-          <h2 id="projects-title">Projects</h2>
-          <span class="section-note">Selected builds</span>
-        </div>
-        <article class="item">
-          <div>
-            <h3 class="item-title">Financial Intelligence Platform</h3>
-            <p>A parallel, multi-agent workflow for researching SEC EDGAR filings. It ingests and indexes 10-K and 10-Q filings, retrieves relevant filings with semantic search and reranking, then coordinates specialist agents to produce source-grounded financial analysis.</p>
-          </div>
-          <div class="item-meta"><span>2026</span><a href="https://github.com/HelloPenguin1/Agentic_Finance_System" target="_blank" rel="noopener noreferrer">GitHub</a></div>
-        </article>
-        <article class="item">
-          <div>
-            <h3 class="item-title">Academic PDF Research Assistant</h3>
-            <p>A research assistant for querying multiple academic papers together. It extracts document structure and tables with Docling, combines BM25 and FAISS retrieval, reranks relevant passages, and uses conversational context for grounded answers.</p>
-          </div>
-          <div class="item-meta"><span>2025</span><a href="https://github.com/HelloPenguin1/Academic-PDF-Retrieval-Augmented-Generation-Assistant" target="_blank" rel="noopener noreferrer">GitHub</a></div>
-        </article>
-      </section>
-
-      <a class="small-link" href="CV.pdf" target="_blank" rel="noopener noreferrer">View CV ↗</a>
-    </main>
-
-    <footer id="contact">
-      <span>© <span id="year">2026</span> Soham Datta</span>
-      <div class="contact-links">
-        <a href="mailto:dattasoham05@gmail.com">Email</a>
-        <a href="https://github.com/HelloPenguin1" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://www.linkedin.com/in/soham-datta-293722283/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="https://drive.google.com/file/d/13fLHyfkdRetAMhcY4MNEIxAJI7q63qW2/view?usp=sharing" target="_blank" rel="noopener noreferrer">CV</a>
-      </div>
-    </footer>
-  </div>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+    <section aria-labelledby="projects">
+      <h2 id="projects">Selected projects</h2>
+      <ul class="projects">
+        <li>
+          <a class="project-name" href="https://github.com/HelloPenguin1/ObligationWatch">ObligationWatch</a>
+          <p class="project-summary">Currently WIP. It's meant to track contract deadlines and draft notices before they're due.</p>
+        </li>
+        <li>
+          <a class="project-name" href="https://github.com/HelloPenguin1/neetcode-gpt">GPT from scratch</a>
+          <p class="project-summary">A minimal GPT written and trained from scratch in PyTorch. Includes a BPE tokenizer, grouped-query attention, RMSNorm, and a KV cache.</p>
+        </li>
+        <li>
+          <a class="project-name" href="https://github.com/HelloPenguin1/Academic-PDF-Retrieval-Augmented-Generation-Assistant">Multi-paper Q&amp;A</a>
+          <p class="project-summary">Docling extracts the text and tables. I combined BM25 with FAISS search, reranked the results, and used RAGAS to check how much of the evidence made it into context.</p>
+        </li>
+        <li>
+          <a class="project-name" href="https://github.com/HelloPenguin1/Agentic_Finance_System">SEC filings analyst</a>
+          <p class="project-summary">Indexes 10-Ks and 10-Qs from EDGAR. Five LangGraph agents research a question in parallel, rerank filing excerpts, and assemble a report with citations.</p>
+        </li>
+        <li>
+          <a class="project-name" href="https://github.com/HelloPenguin1/Paddy_Yield_Prediction">Rice yield in Tamil Nadu</a>
+          <p class="project-summary">Compared six regression models on data from 2,790 farms. I used SHAP to look at which inputs contributed most to each yield estimate.</p>
+        </li>
+      </ul>
+    </section>
+  </main>
 </body>
 </html>

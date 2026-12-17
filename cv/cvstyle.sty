@@ -1,0 +1,52 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{cvstyle}
+
+\RequirePackage{fontspec}
+\setmainfont{Charter}
+\RequirePackage[a4paper, left=19mm, right=19mm, top=15mm, bottom=13mm]{geometry}
+\RequirePackage{microtype}
+\RequirePackage{xcolor}
+\RequirePackage{enumitem}
+\RequirePackage{hyperref}
+
+\definecolor{soft}{HTML}{6F6C66}
+\definecolor{ink}{HTML}{1C1B19}
+
+\pagestyle{empty}
+\linespread{1.1}
+\setlength{\parindent}{0pt}
+\frenchspacing
+\raggedright
+\AtBeginDocument{\color{ink}}
+\hypersetup{colorlinks = true, urlcolor = ink, linkcolor = ink}
+\urlstyle{same}
+
+\newcommand{\caps}[1]{{\small\addfontfeature{LetterSpace=10}\MakeUppercase{#1}}}
+
+\newcommand{\cvheader}[2]{%
+  \begin{center}
+  {\fontsize{22}{26}\selectfont #1\par}
+  \vspace{0.35em}
+  {\small\def\sep{\hspace{0.55em}{\color{soft!60}|}\hspace{0.55em}}#2\par}
+  \end{center}
+  \vspace{-0.5em}}
+
+\newcommand{\cvsection}[1]{%
+  \par\vspace{0.7em}%
+  {\color{soft}\caps{#1}}\par\vspace{0.2em}%
+  {\color{soft!35}\hrule height 0.4pt}\vspace{0.5em}}
+
+\newcommand{\entry}[4]{%
+  \par\textbf{#1}\hfill{\small\color{soft}#3}\par
+  \textit{#2}\hfill{\small\color{soft}#4}\par}
+
+\newcommand{\project}[3]{%
+  \par\textbf{#1}\hspace{0.7em}{\small\color{soft}#2}\hfill{\small\color{soft}#3}\par}
+
+\newenvironment{points}{%
+  \begin{itemize}[leftmargin=1.1em, itemsep=1.5pt, parsep=0pt, topsep=3pt, label={\color{soft}\textbullet}]%
+}{\end{itemize}\vspace{0.35em}}
+
+\newcommand{\skill}[2]{\textbf{#1}\enspace #2\par\vspace{0.15em}}
+
+\endinput
